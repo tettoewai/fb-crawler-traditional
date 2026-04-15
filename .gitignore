@@ -1,0 +1,4 @@
+.venv
+.facebook_session.json
+.geckodriver.log
+posts.jsonl
